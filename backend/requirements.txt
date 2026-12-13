@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+pillow
+python-dotenv
+pytest
+httpx
+diffusers>=0.32
+transformers>=4.46
+accelerate>=1.1
+safetensors>=0.4

@@ -1,0 +1,3 @@
+{"name":"artai","private":true,"type":"module","scripts":{"dev":"vite","build":"vite build"},
+"dependencies":{"react":"^18.3.1","react-dom":"^18.3.1","react-router-dom":"^6.28.0","lucide-react":"^0.460.0","recharts":"^2.13.0"},
+"devDependencies":{"vite":"^6.0.0","@vitejs/plugin-react":"^4.3.0","tailwindcss":"^4.0.0","@tailwindcss/vite":"^4.0.0"}}
